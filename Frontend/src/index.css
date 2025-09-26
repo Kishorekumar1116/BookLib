@@ -1,0 +1,234 @@
+/* ===== Global Reset & Typography ===== */
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+/* ===== Navbar ===== */
+nav {
+  background: linear-gradient(90deg, #4a90e2, #357abd);
+  color: white;
+  padding: 14px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+nav h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s ease-in-out;
+}
+
+nav a:hover {
+  color: #ffdd57;
+}
+
+nav span {
+  font-weight: 600;
+}
+
+nav button {
+  background: #ff4b5c;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+nav button:hover {
+  background: #e84150;
+  transform: scale(1.05);
+}
+
+/* ===== Section Headings ===== */
+h2 {
+  text-align: center;
+  margin: 25px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #34495e;
+}
+
+/* ===== Inputs & Buttons ===== */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"] {
+  padding: 10px;
+  width: 100%;
+  margin: 8px 0;
+  border: 1px solid #d1d8e0;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border: 1px solid #4a90e2;
+  box-shadow: 0 0 4px rgba(74, 144, 226, 0.4);
+}
+
+button {
+  background: #4a90e2;
+  color: white;
+  padding: 10px 16px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #357abd;
+  transform: translateY(-2px);
+}
+
+/* ===== Book Catalog ===== */
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 25px;
+}
+
+.book-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.book-card h3 {
+  color: #2c3e50;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.book-card p {
+  font-size: 14px;
+  margin: 4px 0;
+  color: #555;
+}
+
+/* ===== Shopping Cart & Checkout ===== */
+.checkout-container {
+  width: 90%;
+  max-width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.checkout-container h2 {
+  margin-bottom: 20px;
+  color: #34495e;
+}
+
+.checkout-container div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.checkout-container button {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* ===== Admin Dashboard ===== */
+.admin-container {
+  width: 90%;
+  max-width: 750px;
+  margin: 30px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.admin-container input {
+  margin-bottom: 12px;
+}
+
+.admin-container button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* ===== Forms ===== */
+form {
+  max-width: 420px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+form h2 {
+  margin-bottom: 18px;
+  text-align: center;
+  color: #34495e;
+}
+
+form button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* ===== Responsive Fix ===== */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  nav a {
+    display: block;
+    margin: 6px 0;
+  }
+
+  .checkout-container,
+  .admin-container {
+    padding: 18px;
+  }
+}
